@@ -4,7 +4,7 @@ Deze map is de complete app. Jij hoeft alleen de accounts aan te maken en te upl
 Reken op ongeveer 1 uur werk, plus 14 dagen testen (verplicht voor nieuwe accounts).
 
 Inhoud van deze map:
-- `index.html`: de app (zonder de digibon-tips van de kwaliteitswijzer, die blijven intern)
+- `index.html`: de app, met de digibon-tips uit de Kwaliteitswijzer (met toestemming)
 - `manifest.webmanifest`, `sw.js`, `icons/`, `fonts/`: maken er een installeerbare app van die offline werkt
 - `privacy.html` en `voorwaarden.html`: privacyverklaring en gebruiksvoorwaarden
 - `.well-known/assetlinks.json`: koppelt de website aan de Android-app (vul je in bij stap 5)
@@ -36,7 +36,7 @@ Let op bij GitHub:
 - De repository is openbaar: iedereen kan de bestanden zien. Dat is normaal voor een website. De gebruiksvoorwaarden
   regelen dat niemand de app mag kopiëren of verkopen.
 - Upload **nooit** `signing.keystore` of `signing-key-info.txt` (stap 4). Die bewaar je alleen privé.
-- Upload alleen deze `pwa`-map, nooit de interne versie met de digibon-tips.
+- Let op: omdat de repository openbaar is, kan iedereen ook de digibon-tips lezen.
 
 Liever geen GitHub? Netlify werkt ook: ga naar https://app.netlify.com/drop en sleep deze map in het vak.
 
@@ -78,7 +78,7 @@ Dit zorgt ervoor dat de app er zonder adresbalk uitziet.
 
 ## Elk jaar bijwerken (nieuw Feitenboekje per 1 januari)
 1. Laat de nieuwe gegevens verwerken in `index.html`.
-2. Verhoog in `sw.js` de regel `const VERSIE = 'fw-2026-6';` (bijvoorbeeld naar `'fw-2027-1'`).
+2. Verhoog in `sw.js` de regel `const VERSIE = 'fw-2026-7';` (bijvoorbeeld naar `'fw-2027-1'`).
 3. Upload `index.html` en `sw.js` opnieuw in GitHub (**Add file → Upload files**, bestaande bestanden worden overschreven). Klaar: telefoons krijgen de nieuwe versie vanzelf. Een nieuwe upload in de
    Play Store is daarvoor **niet** nodig, want de app laadt de website.
 

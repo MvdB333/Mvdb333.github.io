@@ -20,6 +20,7 @@ Wat kun je ermee?
 • Gebreken zoeken: tik op een tekening van een auto, fiets, brommer of aanhanger en zie welke codes erbij horen
 • Het exacte bedrag per soort voertuig (auto, motor, brommer, fiets enz.)
 • Zoeken op code of op woord, bijvoorbeeld "gordel", "helm" of "R 536"
+• Digibon in één keer goed: een checklist voor elke bon en tips per feitcode, uit de Kwaliteitswijzer digibon
 • Het volledige feitenboekje met alle 1.611 feitcodes
 • Favorieten en je laatst gekopieerde codes
 • Tik op een code om hem te kopiëren
