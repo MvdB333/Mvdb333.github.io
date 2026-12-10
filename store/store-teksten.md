@@ -29,11 +29,11 @@ Wat kun je ermee?
 
 Geen account, geen reclame, geen tracking. Favorieten worden alleen op je eigen telefoon bewaard.
 
-Gemaakt door MvdB.
+Gemaakt door Mvdb333.
 
 **Categorie:** Naslagwerken (Books & Reference)
 **Tags/zoekwoorden:** feitcodes, feitenboekje, boetes, verkeersboetes, Mulder, handhaving
-**Contact-e-mail:** mikevdborn@live.nl
+**Contact-e-mail:** feitcodewijzer@gmail.com
 **Privacybeleid-URL:** https://JOUW-ADRES/privacy.html
 **Gebruiksvoorwaarden:** https://JOUW-ADRES/voorwaarden.html (staan ook in de app, onderaan > Voorwaarden en privacy)
 

@@ -14,7 +14,7 @@ Inhoud van deze map:
 ---
 
 ## Stap 1 – E-mailadres
-Het contactadres mikevdborn@live.nl staat al in `privacy.html`, `voorwaarden.html` en de app. Vul hetzelfde adres in Play Console in.
+Het contactadres feitcodewijzer@gmail.com staat al in `privacy.html`, `voorwaarden.html` en de app. Vul hetzelfde adres in Play Console in.
 
 ## Stap 2 – Zet de app online met GitHub Pages (gratis)
 De app moet op een eigen https-adres staan. GitHub Pages is gratis en bewaart elke versie, zodat je altijd terug kunt.
@@ -43,7 +43,7 @@ Liever geen GitHub? Netlify werkt ook: ga naar https://app.netlify.com/drop en s
 ## Stap 3 – Maak een Google Play-ontwikkelaarsaccount
 1. Ga naar https://play.google.com/console en kies **Persoonlijk account**.
 2. Betaal eenmalig $25 en doorloop de identiteitscontrole (ID-bewijs en telefoonnummer). Dit kan een paar dagen duren.
-3. Je openbare ontwikkelaarsnaam mag gewoon **MvdB** zijn.
+3. Je openbare ontwikkelaarsnaam mag gewoon **Mvdb333** zijn.
 
 ## Stap 4 – Maak het Android-bestand met PWABuilder
 1. Ga naar https://www.pwabuilder.com en vul je adres uit stap 2 in. Klik **Start**.
@@ -51,7 +51,7 @@ Liever geen GitHub? Netlify werkt ook: ga naar https://app.netlify.com/drop en s
 3. Vul in:
    - **Package ID:** bijvoorbeeld `nl.mvdb.feitcodewijzer` (dit kun je later nooit meer veranderen)
    - **App name:** Feitcode Wijzer · **Short name:** Feitcodes
-   - **Signing key:** *Create new*. Vul je naam (MvdB) en een wachtwoord in.
+   - **Signing key:** *Create new*. Vul je naam (Mvdb333) en een wachtwoord in.
 4. Download de zip. Daarin zitten onder andere:
    - een `.aab`-bestand: dat upload je naar Google Play
    - `signing.keystore` en `signing-key-info.txt`: **bewaar deze goed** (bijvoorbeeld in je cloud). Zonder deze bestanden kun je de app nooit meer bijwerken.
@@ -78,7 +78,7 @@ Dit zorgt ervoor dat de app er zonder adresbalk uitziet.
 
 ## Elk jaar bijwerken (nieuw Feitenboekje per 1 januari)
 1. Laat de nieuwe gegevens verwerken in `index.html`.
-2. Verhoog in `sw.js` de regel `const VERSIE = 'fw-2026-10';` (bijvoorbeeld naar `'fw-2027-1'`).
+2. Verhoog in `sw.js` de regel `const VERSIE = 'fw-2026-12';` (bijvoorbeeld naar `'fw-2027-1'`).
 3. Upload `index.html` en `sw.js` opnieuw in GitHub (**Add file → Upload files**, bestaande bestanden worden overschreven). Klaar: telefoons krijgen de nieuwe versie vanzelf. Een nieuwe upload in de
    Play Store is daarvoor **niet** nodig, want de app laadt de website.
 
