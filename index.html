@@ -266,7 +266,7 @@ body.sub .ed{display:none}
 <footer id="foot"></footer>
 <nav class="nav" aria-label="Menu"><button data-nav="" id="nv-home"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Start</button><button data-nav="favorieten" id="nv-fav"><svg viewBox="0 0 24 24"><path d="m12 3.5 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>Favorieten</button><button data-nav="zoek" id="nv-zoek"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Zoeken</button></nav>
 <script>
-{
+(function(){
 /* ===== JAARLIJKS BIJWERKEN: pas alleen BRON en de codes in SITUATIES aan. ===== */
 const BRON={jaar:2026,geldig:'1 januari 2026',
   naam:'OM Feitenboekje 2026 (incl. errata 1 t/m 4) en Feitenboekje Parkeren en Overlast 2026',
@@ -2946,7 +2946,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const app=document.getElementById('app'),q=document.getElementById('q');
 document.getElementById('ed').textContent='Editie '+BRON.jaar;
 {const th=SITUATIES.filter(x=>!x.boek&&!x.hide).flatMap(x=>x.themas||[]).filter(t=>!t.go),n=new Set(SITUATIES.flatMap(x=>(x.themas||[]).flatMap(t=>t.codes.map(c=>c[0])))).size;setTimeout(()=>{const f=document.getElementById('fst');if(f)f.textContent=`${n} feitcodes · ${th.length} thema's + volledig feitenboekje`})}
-document.getElementById('foot').innerHTML=`<p class="warn"><b>Geen officiële app van de politie of het Openbaar Ministerie.</b> Er kunnen fouten in deze app staan. Controleer bij twijfel altijd het officiële Feitenboekje.</p><p class="fsrc">Bron: <a href="${BRON.url}">${esc(BRON.naam)}</a>, geldig vanaf ${esc(BRON.geldig)}. De officiële tekst is leidend. Bedragen zijn exclusief administratiekosten.</p><p class="flinks"><a href="#voorwaarden">Voorwaarden en privacy</a></p><p class="fmeta"><span id="fst"></span><span>Gemaakt door Mvdb333 · versie 10 dec 08:55</span></p>`;
+document.getElementById('foot').innerHTML=`<p class="warn"><b>Geen officiële app van de politie of het Openbaar Ministerie.</b> Er kunnen fouten in deze app staan. Controleer bij twijfel altijd het officiële Feitenboekje.</p><p class="fsrc">Bron: <a href="${BRON.url}">${esc(BRON.naam)}</a>, geldig vanaf ${esc(BRON.geldig)}. De officiële tekst is leidend. Bedragen zijn exclusief administratiekosten.</p><p class="flinks"><a href="#voorwaarden">Voorwaarden en privacy</a></p><p class="fmeta"><span id="fst"></span><span>Gemaakt door Mvdb333 · versie 10 dec 09:05</span></p>`;
 
 const WIE=[['bestuurder','Auto'],['passagier','Passagier'],['kind','Kind'],['fiets','Fietser'],['brom','Brom/snor'],['motor','Motor'],['aanhanger','Aanhanger'],['vrachtbus','Bus/vracht/taxi'],['overig','Overig'],['persoon','Persoon'],['hond','Hondenbezitter'],['voetganger','Voetganger']];
 const RULES=[['bestuurder',/bestuurder|motorvoertuig|motorrijtuig|personenauto|bedrijfsauto/],['kind',/kind|onder (3|8|12|16|18)|3 t\/m/],['passagier',/passagier|personen vervoerd/],
@@ -3260,7 +3260,7 @@ const apply=t=>{document.documentElement.dataset.theme=t;thb.setAttribute('aria-
 apply(document.documentElement.dataset.theme==='dark'?'dark':'light');
 thb.addEventListener('click',e=>{e.stopPropagation();const t=document.documentElement.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('fw-thema',t)}catch(x){}apply(t)});}
 
-}
+})();
 if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')&&!/claude|anthropic|claudeusercontent/.test(location.hostname)){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
 </script>
 </body>
