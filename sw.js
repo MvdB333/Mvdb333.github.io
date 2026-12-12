@@ -1,5 +1,5 @@
 // Feitcode Wijzer: offline werken. Verhoog VERSIE bij elke nieuwe editie van de app.
-const VERSIE = 'fw-2026-18';
+const VERSIE = 'fw-2026-19';
 const BESTANDEN = ['./', './index.html', './manifest.webmanifest', './privacy.html', './voorwaarden.html',
   './fonts/manrope-latin.woff2', './fonts/manrope-latin-ext.woff2',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-192.png', './icons/maskable-512.png'];
@@ -13,6 +13,8 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET') return;
   const url = new URL(e.request.url);
+  // Andere sites (zoals de RDW bij kenteken opzoeken): nooit uit de cache, altijd live
+  if (url.origin !== self.location.origin) return;
   // Pagina: eerst netwerk (nieuwste versie), anders uit de cache
   if (e.request.mode === 'navigate') {
     e.respondWith(fetch(e.request).then(r => { const k = r.clone(); caches.open(VERSIE).then(c => c.put('./index.html', k)); return r; })
