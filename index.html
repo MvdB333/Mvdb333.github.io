@@ -242,6 +242,10 @@ body.sub .ed{display:none}
 .ktl .ok{color:var(--ld10)}.ktl .no{color:#c62828}.ktl .mu{color:var(--mut);font-weight:600}
 .ktb{display:inline-flex;align-items:center;gap:6px;min-height:46px;padding:0 18px;border:0;border-radius:12px;background:var(--ink);color:var(--bg);font:inherit;font-weight:700;font-size:15px;cursor:pointer}.ktb[disabled]{opacity:.6}
 .ktb.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.ktc{border:0;border-radius:8px;background:var(--ld9);color:var(--acc);font:inherit;font-weight:700;font-size:13px;padding:3px 8px;margin-left:4px;cursor:pointer}
+.ktx{display:block;font-weight:500;color:var(--mut);font-size:13.5px;margin-top:2px}.ktr{display:block;border:0;background:none;padding:0;font-family:inherit;cursor:pointer;margin-top:4px;font-size:13.5px;font-weight:700;color:var(--acc2,var(--acc))}
+.ktw{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:#fdecec;color:#8e1b1b;font-size:14.5px;border:1px solid #f3c2c2}.ktw .ktc{background:#fff}
+:root[data-theme=dark] .ktw{background:#3a1717;color:#ffcdcd;border-color:#5c2626}
 .ktsrc{margin:12px 0 0;font-size:12px;color:var(--mut)}
 .tgr{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:8px 0 2px}.tgr .kwb{margin:0}.tgr .pill{display:inline-flex;align-items:center;box-sizing:border-box;min-height:34px;margin:0;padding:0 12px;border-radius:999px;font-size:13.5px;line-height:1}.tgr .kwb{min-height:34px;box-sizing:border-box}
 .kwb{display:inline-flex;align-items:center;gap:6px;margin:8px 0 2px;padding:7px 12px;border-radius:999px;border:1px solid var(--ld18);background:var(--ld19);color:var(--ld20);font:inherit;font-size:13.5px;font-weight:700;cursor:pointer}.kwb svg{width:16px;height:16px}
@@ -2983,7 +2987,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const app=document.getElementById('app'),q=document.getElementById('q');
 document.getElementById('ed').textContent='Editie '+BRON.jaar;
 {const th=SITUATIES.filter(x=>!x.boek&&!x.hide).flatMap(x=>x.themas||[]).filter(t=>!t.go),n=new Set(SITUATIES.flatMap(x=>(x.themas||[]).flatMap(t=>t.codes.map(c=>c[0])))).size;setTimeout(()=>{const f=document.getElementById('fst');if(f)f.textContent=`${n} feitcodes · ${th.length} thema's + volledig feitenboekje`})}
-document.getElementById('foot').innerHTML=`<p class="warn"><b>Geen officiële app van de politie of het Openbaar Ministerie.</b> Er kunnen fouten in deze app staan. Controleer bij twijfel altijd het officiële Feitenboekje.</p><p class="fsrc">Bron: <a href="${BRON.url}">${esc(BRON.naam)}</a>, geldig vanaf ${esc(BRON.geldig)}. De officiële tekst is leidend. Bedragen zijn exclusief administratiekosten.</p><p class="flinks"><a href="#voorwaarden">Voorwaarden en privacy</a></p><p class="fmeta"><span id="fst"></span><span>Gemaakt door Mvdb333 · versie 12 dec 07:50</span></p>`;
+document.getElementById('foot').innerHTML=`<p class="warn"><b>Geen officiële app van de politie of het Openbaar Ministerie.</b> Er kunnen fouten in deze app staan. Controleer bij twijfel altijd het officiële Feitenboekje.</p><p class="fsrc">Bron: <a href="${BRON.url}">${esc(BRON.naam)}</a>, geldig vanaf ${esc(BRON.geldig)}. De officiële tekst is leidend. Bedragen zijn exclusief administratiekosten.</p><p class="flinks"><a href="#voorwaarden">Voorwaarden en privacy</a></p><p class="fmeta"><span id="fst"></span><span>Gemaakt door Mvdb333 · versie 12 dec 08:10</span></p>`;
 
 const WIE=[['bestuurder','Auto'],['passagier','Passagier'],['kind','Kind'],['fiets','Fietser'],['brom','Brom/snor'],['motor','Motor'],['aanhanger','Aanhanger'],['vrachtbus','Bus/vracht/taxi'],['overig','Overig'],['persoon','Persoon'],['hond','Hondenbezitter'],['voetganger','Voetganger']];
 const RULES=[['bestuurder',/bestuurder|motorvoertuig|motorrijtuig|personenauto|bedrijfsauto/],['kind',/kind|onder (3|8|12|16|18)|3 t\/m/],['passagier',/passagier|personen vervoerd/],
@@ -3283,6 +3287,16 @@ function ktSoort(v){const s=String(v.voertuigsoort||''),cat=String(v.europese_vo
  if(s==='Bus'||taxi||(s==='Bedrijfsauto'&&max>3500))return{l:s+(taxi?' (taxi)':''),go:'verkeer',w:'vrachtbus',k:'Bus/vracht/taxi'};
  if(/trekker|beperkte snelheid|mobiele machine/i.test(s))return{l:s,go:'verkeer',w:'overig',k:'Overig'};
  return{l:s||'Voertuig',go:'verkeer',w:'bestuurder',k:'Auto'}}
+function ktRb(v){const s=String(v.voertuigsoort||''),m=+v.toegestane_maximum_massa_voertuig||0,zit=+v.aantal_zitplaatsen||0,cat=String(v.europese_voertuigcategorie||'');
+ if(s==='Bromfiets')return['AM',cat==='L6'?'Brommobiel: AM of B.':'AM, of B of A (daar staat AM automatisch op).'];
+ if(/Motorfiets/.test(s))return['A1, A2 of A','Hangt af van het vermogen: A1 tot 11 kW, A2 tot 35 kW, daarboven A.'];
+ if(/Driewielig/.test(s))return['B, A1 of A','B mag als het rijbewijs B is gehaald vóór 19 januari 2013.'];
+ if(/Oplegger/.test(s))return['CE','Oplegger achter een vrachtwagen.'];
+ if(/aanhangwagen/i.test(s))return m&&m<=750?['B','Aanhanger tot 750 kg.']:['B, B met code 96 of BE','Hangt af van het gewicht van auto en aanhanger samen.'];
+ if(/trekker|beperkte snelheid/i.test(s))return['T',''];
+ if(s==='Bus')return zit&&zit<=17?['D1','Maximaal 16 passagiers.']:['D',''];
+ if(/Personenauto|Bedrijfsauto/.test(s)){if(!m||m<=3500)return['B',''];if(m<=7500)return['C1','Toegestaan gewicht '+m.toLocaleString('nl-NL')+' kg.'+(/kampeer/i.test(String(v.inrichting||''))?' Een elektrische camper tot 4.250 kg mag soms met B.':'')];return['C','Toegestaan gewicht '+m.toLocaleString('nl-NL')+' kg.']}
+ return null}
 function ktRes(n){const r=KTC[n];
  if(r.err)return `${ktPlate(n)}<p class="ktm">${esc(r.err)}</p><button class="ktb ghost" data-kt="${n}">Opnieuw proberen</button>`;
  const v=r.v,so=ktSoort(v),now=new Date(),td=now.getFullYear()*10000+(now.getMonth()+1)*100+now.getDate(),apk=String(v.vervaldatum_apk||'');
@@ -3290,10 +3304,13 @@ function ktRes(n){const r=KTC[n];
  const kleur=v.eerste_kleur&&v.eerste_kleur!=='N.v.t.'?String(v.eerste_kleur).toLowerCase():'';
  const rows=[];
  if(apk||!/Bromfiets|aanhangwagen|oplegger/i.test(String(v.voertuigsoort||'')))rows.push(['APK',apk?(+apk>=td?`<span class="ok">Geldig tot ${ktDate(apk)}</span>`:`<span class="no">Verlopen op ${ktDate(apk)}</span>`):'<span class="mu">Geen APK bekend</span>']);
+ if(apk&&+apk<td){const kc=(+v.toegestane_maximum_massa_voertuig||0)>3500?'K 046 b':'K 045 b';rows[rows.length-1][1]+=` <button class="ktc" data-q="${kc}">${kc}</button>`}
  if(v.wam_verzekerd)rows.push(['Verzekerd',v.wam_verzekerd==='Ja'?'<span class="ok">Ja</span>':v.wam_verzekerd==='Nee'?'<span class="no">Nee</span>':`<span class="mu">${esc(v.wam_verzekerd)}</span>`]);
  if(v.openstaande_terugroepactie_indicator==='Ja')rows.push(['Terugroepactie','<span class="no">Staat open</span>']);
  if(v.export_indicator==='Ja')rows.push(['Export','<span class="no">Afgemeld voor export</span>']);
- return `${ktPlate(n)}<p class="ktn">${esc(naam||so.l)}</p><p class="kts">${esc(so.l)}${kleur?' · '+esc(kleur):''}${v.datum_eerste_toelating?' · sinds '+esc(String(v.datum_eerste_toelating).slice(0,4)):''}</p><dl class="ktl">${rows.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl><button class="ktb" data-ktgo="${so.go}" data-ktw="${so.w}">Codes voor ${esc(so.k.toLowerCase())} bekijken <span aria-hidden="true">›</span></button><p class="ktsrc">Bron: open data RDW. Een momentopname; controleer bij twijfel in de politiesystemen.</p>`}
+ const rb=ktRb(v);if(rb)rows.push(['Rijbewijs',`${esc(rb[0])}${rb[1]?`<small class="ktx">${esc(rb[1])}</small>`:''}<button class="ktr" data-go="rijbewijs">Welk rijbewijs? ›</button>`]);
+ const wok=v.wacht_op_keuren==='Ja'?`<div class="ktw"><b>Wacht op keuren (WOK)</b><br>De RDW heeft bepaald dat dit voertuig niet de weg op mag. Rijdt het toch: <button class="ktc" data-q="K 048 a">K 048 a</button> (na herstel) of <button class="ktc" data-q="K 048 b">K 048 b</button> (zonder reparatie).</div>`:'';
+ return `${ktPlate(n)}${wok}<p class="ktn">${esc(naam||so.l)}</p><p class="kts">${esc(so.l)}${kleur?' · '+esc(kleur):''}${v.datum_eerste_toelating?' · sinds '+esc(String(v.datum_eerste_toelating).slice(0,4)):''}</p><dl class="ktl">${rows.map(([a,b])=>`<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl><button class="ktb" data-ktgo="${so.go}" data-ktw="${so.w}">Codes voor ${esc(so.k.toLowerCase())} bekijken <span aria-hidden="true">›</span></button><p class="ktsrc">Bron: open data RDW. Een momentopname; controleer bij twijfel in de politiesystemen.</p>`}
 const ktHtml=n=>`<h2>Kenteken</h2><div class="kt" id="kt">${KTC[n]&&!KTC[n].busy?ktRes(n):`${ktPlate(n)}<p class="ktm">Zoek de voertuigsoort, APK en verzekering op bij de RDW. Hiervoor is internet nodig.</p><button class="ktb" data-kt="${n}"${KTC[n]&&KTC[n].busy?' disabled':''}>${KTC[n]&&KTC[n].busy?'Bezig met zoeken…':'Opzoeken bij RDW'}</button>`}</div>`;
 async function ktLookup(n){const box=()=>document.getElementById('kt');
  if(!navigator.onLine){KTC[n]={err:'Geen internet. Kenteken opzoeken werkt alleen online.'};if(box())box().innerHTML=ktRes(n);return}

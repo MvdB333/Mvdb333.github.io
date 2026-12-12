@@ -78,7 +78,7 @@ Dit zorgt ervoor dat de app er zonder adresbalk uitziet.
 
 ## Elk jaar bijwerken (nieuw Feitenboekje per 1 januari)
 1. Laat de nieuwe gegevens verwerken in `index.html`.
-2. Verhoog in `sw.js` de regel `const VERSIE = 'fw-2026-19';` (bijvoorbeeld naar `'fw-2027-1'`).
+2. Verhoog in `sw.js` de regel `const VERSIE = 'fw-2026-20';` (bijvoorbeeld naar `'fw-2027-1'`).
 3. Upload `index.html` en `sw.js` opnieuw in GitHub (**Add file → Upload files**, bestaande bestanden worden overschreven). Klaar: telefoons krijgen de nieuwe versie vanzelf. Een nieuwe upload in de
    Play Store is daarvoor **niet** nodig, want de app laadt de website.
 
