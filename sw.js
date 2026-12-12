@@ -1,5 +1,5 @@
 // Feitcode Wijzer: offline werken. Verhoog VERSIE bij elke nieuwe editie van de app.
-const VERSIE = 'fw-2026-21';
+const VERSIE = 'fw-2026-22';
 const BESTANDEN = ['./', './index.html', './manifest.webmanifest', './privacy.html', './voorwaarden.html',
   './fonts/manrope-latin.woff2', './fonts/manrope-latin-ext.woff2',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-192.png', './icons/maskable-512.png'];

@@ -9,7 +9,7 @@ Inhoud van deze map:
 - `privacy.html` en `voorwaarden.html`: privacyverklaring en gebruiksvoorwaarden
 - `.well-known/assetlinks.json`: koppelt de website aan de Android-app (vul je in bij stap 5)
 - `.nojekyll`: leeg bestand, nodig voor GitHub Pages (anders wordt `.well-known` niet getoond)
-- `store/`: pictogram, functieafbeelding, screenshots en alle teksten voor de Play Store
+- De Play Store-afbeeldingen en -teksten staan apart in `play-store-materiaal.zip` (map `store/`). Zet die NIET op GitHub.
 
 ---
 
@@ -78,7 +78,7 @@ Dit zorgt ervoor dat de app er zonder adresbalk uitziet.
 
 ## Elk jaar bijwerken (nieuw Feitenboekje per 1 januari)
 1. Laat de nieuwe gegevens verwerken in `index.html`.
-2. Verhoog in `sw.js` de regel `const VERSIE = 'fw-2026-21';` (bijvoorbeeld naar `'fw-2027-1'`).
+2. Verhoog in `sw.js` de regel `const VERSIE = 'fw-2026-22';` (bijvoorbeeld naar `'fw-2027-1'`).
 3. Upload `index.html` en `sw.js` opnieuw in GitHub (**Add file → Upload files**, bestaande bestanden worden overschreven). Klaar: telefoons krijgen de nieuwe versie vanzelf. Een nieuwe upload in de
    Play Store is daarvoor **niet** nodig, want de app laadt de website.
 
