@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "nl.mvdb.feitcodewijzer",
+        "sha256_cert_fingerprints": ["65:10:6B:2A:86:34:6C:C2:2F:96:AF:C8:48:B9:EB:6C:B3:1B:A3:62:9B:50:1B:A7:85:1E:92:32:E2:BE:6F:72"]
+      }
+    }]
