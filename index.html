@@ -1276,6 +1276,11 @@ footer .fsrc,footer .flinks,footer .fmeta{text-align:center!important;max-width:
 :root[data-theme=light] .ktrow button{background:#004682}
 .ktmsg{margin:8px 0 0;font-size:13px;color:#b4313c}.ktmsg:empty{display:none}
 </style>
+<style>
+/* 13 dec 17:45: waarschuwing rustiger */
+footer .fwarn{display:block!important;max-width:620px!important;padding:10px 14px!important;border:1px solid var(--bd,var(--line))!important;border-top:1px solid var(--bd,var(--line))!important;box-shadow:none!important;background:transparent!important;border-radius:12px!important}
+footer .fwarn p{font-size:12px!important;line-height:1.45!important;margin:0 0 2px!important;color:var(--mut)!important}footer .fwarn b{font-weight:600!important;color:var(--ink)!important}
+</style>
 <!-- /NIELS-STIJL -->
 </head>
 <body>
@@ -3980,7 +3985,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const app=document.getElementById('app'),q=document.getElementById('q');
 document.getElementById('ed').textContent='Editie '+BRON.jaar;
 {const th=SITUATIES.filter(x=>!x.boek&&!x.hide).flatMap(x=>x.themas||[]).filter(t=>!t.go),n=new Set(SITUATIES.flatMap(x=>(x.themas||[]).flatMap(t=>t.codes.map(c=>c[0])))).size;setTimeout(()=>{const f=document.getElementById('fst');if(f)f.textContent=`${n} feitcodes · ${th.length} thema's + volledig feitenboekje`})}
-document.getElementById('foot').innerHTML=`<div class="fwarn" role="note"><span class="fwi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 2.5 20h19z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 10v4.5M12 17.2v.3" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span><div><p><b>Let op: dit is geen officiële app van de politie of het Openbaar Ministerie.</b></p><p>De inhoud kan fouten bevatten of verouderd zijn. Controleer altijd de officiële bronnen: het Feitenboekje, de wet- en regelgeving en de instructies van je werkgever. Jij beslist zelf en blijft zelf verantwoordelijk. De maker is niet aansprakelijk voor het gebruik van deze app.</p></div></div><p class="fsrc">Bron: <a href="${BRON.url}">${esc(BRON.naam)}</a>, geldig vanaf ${esc(BRON.geldig)}. De officiële tekst is leidend. Bedragen zijn exclusief administratiekosten.</p><p class="flinks"><a href="#voorwaarden">Voorwaarden en privacy</a></p><p class="fmeta"><span id="fst"></span><span>Gemaakt door Mvdb333 · versie 13 dec 17:40</span></p>`;
+document.getElementById('foot').innerHTML=`<div class="fwarn" role="note"><div><p><b>Let op: dit is geen officiële app van de politie of het Openbaar Ministerie.</b></p><p>De inhoud kan fouten bevatten of verouderd zijn. Controleer altijd de officiële bronnen: het Feitenboekje, de wet- en regelgeving en de instructies van je werkgever. Jij beslist zelf en blijft zelf verantwoordelijk. De maker is niet aansprakelijk voor het gebruik van deze app.</p></div></div><p class="fsrc">Bron: <a href="${BRON.url}">${esc(BRON.naam)}</a>, geldig vanaf ${esc(BRON.geldig)}. De officiële tekst is leidend. Bedragen zijn exclusief administratiekosten.</p><p class="flinks"><a href="#voorwaarden">Voorwaarden en privacy</a></p><p class="fmeta"><span id="fst"></span><span>Gemaakt door Mvdb333 · versie 13 dec 17:45</span></p>`;
 
 const WIE=[['bestuurder','Auto'],['passagier','Passagier'],['kind','Kind'],['fiets','Fietser'],['brom','Brom/snor'],['motor','Motor'],['aanhanger','Aanhanger'],['vrachtbus','Bus/vracht/taxi'],['overig','Overig'],['persoon','Persoon'],['hond','Hondenbezitter'],['voetganger','Voetganger']];
 const RULES=[['bestuurder',/bestuurder|motorvoertuig|motorrijtuig|personenauto|bedrijfsauto/],['kind',/kind|onder (3|8|12|16|18)|3 t\/m/],['passagier',/passagier|personen vervoerd/],
