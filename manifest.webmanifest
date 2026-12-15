@@ -1,7 +1,7 @@
 {
-  "name": "Feitcode Wijzer",
-  "short_name": "Feitcodes",
-  "description": "Zoek snel feitcodes en boetebedragen uit het Feitenboekje 2026. Geen officiële app van de politie of het OM.",
+  "name": "Straatwijs",
+  "short_name": "Straatwijs",
+  "description": "Alle informatie voor op straat snel bij de hand: feitcodes, boetebedragen en handige hulpmiddelen. Geen officiële app van de politie of het OM.",
   "id": "/",
   "start_url": "/",
   "scope": "/",
@@ -10,11 +10,34 @@
   "background_color": "#f4f1ec",
   "theme_color": "#1d1e22",
   "lang": "nl",
-  "categories": ["reference", "utilities"],
+  "categories": [
+    "reference",
+    "utilities"
+  ],
   "icons": [
-    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-    {"src": "icons/maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
-    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }

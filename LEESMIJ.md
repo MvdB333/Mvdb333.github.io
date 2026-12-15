@@ -1,4 +1,4 @@
-# Feitcode Wijzer in de Google Play Store – stappenplan
+# Straatwijs in de Google Play Store – stappenplan
 
 Deze map is de complete app. Jij hoeft alleen de accounts aan te maken en te uploaden.
 Reken op ongeveer 1 uur werk, plus 14 dagen testen (verplicht voor nieuwe accounts).
@@ -6,6 +6,7 @@ Reken op ongeveer 1 uur werk, plus 14 dagen testen (verplicht voor nieuwe accoun
 Inhoud van deze map:
 - `index.html`: de app, met de digibon-tips uit de Kwaliteitswijzer (met toestemming)
 - `manifest.webmanifest`, `sw.js`, `icons/`, `fonts/`: maken er een installeerbare app van die offline werkt
+- `img/borden/`: de verkeersborden (Wikimedia Commons, RVV 1990, publiek domein). Upload deze map mee, anders zie je lege vakjes
 - `privacy.html` en `voorwaarden.html`: privacyverklaring en gebruiksvoorwaarden
 - `.well-known/assetlinks.json`: koppelt de website aan de Android-app (vul je in bij stap 5)
 - `.nojekyll`: leeg bestand, nodig voor GitHub Pages (anders wordt `.well-known` niet getoond)
@@ -50,7 +51,7 @@ Liever geen GitHub? Netlify werkt ook: ga naar https://app.netlify.com/drop en s
 2. Klik **Package For Stores** en kies **Android → Generate Package**.
 3. Vul in:
    - **Package ID:** bijvoorbeeld `nl.mvdb.feitcodewijzer` (dit kun je later nooit meer veranderen)
-   - **App name:** Feitcode Wijzer · **Short name:** Feitcodes
+   - **App name:** Straatwijs · **Short name:** Straatwijs
    - **Signing key:** *Create new*. Vul je naam (Mvdb333) en een wachtwoord in.
 4. Download de zip. Daarin zitten onder andere:
    - een `.aab`-bestand: dat upload je naar Google Play
@@ -67,7 +68,7 @@ Dit zorgt ervoor dat de app er zonder adresbalk uitziet.
 5. Controleer: `https://JOUW-ADRES/.well-known/assetlinks.json` moet je bestand tonen.
 
 ## Stap 6 – App aanmaken in Play Console
-1. **App maken**. Naam: Feitcode Wijzer. Taal: Nederlands. Type: App. Gratis.
+1. **App maken**. Naam: Straatwijs. Taal: Nederlands. Type: App. Gratis.
 2. Vul **Store-vermelding** in met de teksten en afbeeldingen uit `store/store-teksten.md`.
 3. Vul de vragenlijsten in (privacybeleid, advertenties, gegevensveiligheid, contentclassificatie, doelgroep).
    De antwoorden staan in `store/store-teksten.md`.
