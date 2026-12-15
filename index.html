@@ -1580,6 +1580,8 @@ header .hchip:active{background:rgba(255,255,255,.16)!important}
 @media (max-width:374px){.srch input::placeholder{font-size:14.5px}}
 .sw-nocode{font-size:14.5px!important;line-height:1.5!important}
 .kc-f.warn,.kc-f.bad{background:none!important;border:0!important;border-bottom:1px solid var(--bd)!important;border-radius:0!important;padding:10px 0!important;margin:0!important;box-shadow:none!important;color:inherit!important;font-size:inherit!important;text-align:left!important}
+/* 15 dec 18:50 Mike: zoekbalk iets minder rond dan V58 */
+.srch input{border-radius:10px!important}
 </style></head>
 <body>
 <header>
@@ -4318,7 +4320,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const app=document.getElementById('app'),q=document.getElementById('q');
 document.getElementById('ed').textContent='Editie '+BRON.jaar;
 {const th=SITUATIES.filter(x=>!x.boek&&!x.hide).flatMap(x=>x.themas||[]).filter(t=>!t.go),n=new Set(SITUATIES.flatMap(x=>(x.themas||[]).flatMap(t=>t.codes.map(c=>c[0])))).size;setTimeout(()=>{const f=document.getElementById('fst');if(f)f.textContent=`${n} feitcodes · ${th.length} thema's + volledig feitenboekje`})}
-document.getElementById('foot').innerHTML=`<div class="fwarn" role="note"><div><p><b>Let op: dit is geen officiële app van de politie of het Openbaar Ministerie.</b></p><p>De inhoud kan fouten bevatten of verouderd zijn. Controleer altijd de officiële bronnen: het Feitenboekje, de wet- en regelgeving en de instructies van je werkgever. Jij beslist zelf en blijft zelf verantwoordelijk. De maker is niet aansprakelijk voor het gebruik van deze app.</p></div></div><p class="fsrc">Bron: <a href="${BRON.url}">${esc(BRON.naam)}</a>, geldig vanaf ${esc(BRON.geldig)}. De officiële tekst is leidend. Bedragen zijn exclusief administratiekosten.</p><p class="flinks"><a href="#voorwaarden">Voorwaarden en privacy</a></p><p class="fmeta"><span id="fst"></span><span>Gemaakt door Mvdb333 · versie 15 dec 18:15</span></p>`;
+document.getElementById('foot').innerHTML=`<div class="fwarn" role="note"><div><p><b>Let op: dit is geen officiële app van de politie of het Openbaar Ministerie.</b></p><p>De inhoud kan fouten bevatten of verouderd zijn. Controleer altijd de officiële bronnen: het Feitenboekje, de wet- en regelgeving en de instructies van je werkgever. Jij beslist zelf en blijft zelf verantwoordelijk. De maker is niet aansprakelijk voor het gebruik van deze app.</p></div></div><p class="fsrc">Bron: <a href="${BRON.url}">${esc(BRON.naam)}</a>, geldig vanaf ${esc(BRON.geldig)}. De officiële tekst is leidend. Bedragen zijn exclusief administratiekosten.</p><p class="flinks"><a href="#voorwaarden">Voorwaarden en privacy</a></p><p class="fmeta"><span id="fst"></span><span>Gemaakt door Mvdb333 · versie 15 dec 18:50</span></p>`;
 
 const WIE=[['bestuurder','Auto'],['passagier','Passagier'],['kind','Kind'],['fiets','Fietser'],['brom','Brom/snor'],['motor','Motor'],['aanhanger','Aanhanger'],['vrachtbus','Bus/vracht/taxi'],['overig','Overig'],['persoon','Persoon'],['hond','Hondenbezitter'],['voetganger','Voetganger']];
 const RULES=[['bestuurder',/bestuurder|motorvoertuig|motorrijtuig|personenauto|bedrijfsauto/],['kind',/kind|onder (3|8|12|16|18)|3 t\/m/],['passagier',/passagier|personen vervoerd/],
