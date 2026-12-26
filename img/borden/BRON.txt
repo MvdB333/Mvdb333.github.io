@@ -6,13 +6,11 @@ A2	Nederlands_verkeersbord_A2.svg
 A3	Nederlands_verkeersbord_A3.svg
 A4	Nederlands_verkeersbord_A4.svg
 A5	Nederlands_verkeersbord_A5.svg
-B1	Nederlandse_Wegenverkeersregeling_1941_figuur_89.svg
 B2	Nederlands_verkeersbord_B2_2023.svg
 B3	Nederlands_verkeersbord_B3.svg
 B4	Nederlands_verkeersbord_B4.svg
 B5	Nederlands_verkeersbord_B5.svg
 B6	Nederlands_verkeersbord_B6_mb.svg
-B7	Nederlands_verkeersbord_B7_(1966-1979).svg
 C1	Nederlands_verkeersbord_C1_mb.svg
 C2	Nederlands_verkeersbord_C2_mb.svg
 C3	Nederlands_verkeersbord_C3.svg
@@ -83,10 +81,6 @@ F21	Nederlands_verkeersbord_F21.svg
 F22	Nederlands_verkeersbord_F22.svg
 G1	Nederlands_verkeersbord_G1_zb.svg
 G2	Nederlands_verkeersbord_G2_zb.svg
-G3	Nederlandse_Wegenverkeersregeling_1966_figuur_57b.svg
-G4	Nederlandse_Wegenverkeersregeling_1966_figuur_58b.svg
-G5	Nederlandse_Wegenverkeersregeling_1966_figuur_57c.svg
-G6	Nederlandse_Wegenverkeersregeling_1966_figuur_58c.svg
 G7	Nederlands_verkeersbord_G7_Zone.svg	(bijgesneden: zonder zonebord)
 G8	Nederlands_verkeersbord_G8.svg
 G9	Nederlands_verkeersbord_G9.svg
@@ -95,13 +89,10 @@ G11	Nederlands_verkeersbord_G11.svg
 G12	Nederlands_verkeersbord_G12.svg
 G12a	Nederlands_verkeersbord_G12a.svg
 G12b	Nederlands_verkeersbord_G12b.svg
-G13	Nederlands_verkeersbord_G13_tweetalig_Nederlands-Fries.svg
 G14	Nederlands_verkeersbord_G14.svg
 H1	Nederlands_verkeersbord_H1.svg
 H2	Nederlands_verkeersbord_H2.svg
 J1	Nederlands_verkeersbord_J1_2023.svg
-J2	Netherlands_traffic_sign_J2-F.svg
-J3	Netherlands_traffic_sign_J3-F.svg
 J4	Nederlands_verkeersbord_J4_2023.svg
 J5	Nederlands_verkeersbord_J5_2023.svg
 J6	Nederlands_verkeersbord_J6_2023.svg
@@ -122,7 +113,6 @@ J20	Nederlands_verkeersbord_J20_2023.svg
 J21	Nederlands_verkeersbord_J21_2023.svg
 J22	Nederlands_verkeersbord_J22_2023.svg
 J23	Nederlands_verkeersbord_J23_2023.svg
-J24	Nederlandse_Wegenverkeersregeling_1966_figuur_87.svg
 J25	Nederlands_verkeersbord_J25_2023.svg
 J26	Nederlands_verkeersbord_J26_2023.svg
 J27	Nederlands_verkeersbord_J27_2023.svg
@@ -153,7 +143,6 @@ K12	Nederlands_verkeersbord_K12.svg
 K13	Nederlands_verkeersbord_K13.svg
 K14	Nederlands_verkeersbord_K14.svg
 L1	Nederlands_verkeersbord_L1.svg
-L2	Nederlandse_Wegenverkeersregeling_1966_figuur_96a.svg
 L3a	Nederlands_verkeersbord_L3a.svg
 L3b	Nederlands_verkeersbord_L3b.svg
 L3c	Nederlands_verkeersbord_L3c.svg
@@ -175,3 +164,14 @@ L18	Nederlands_verkeersbord_L18.svg
 L19	Nederlands_verkeersbord_L19_(rechts).svg
 L20	Nederlands_verkeersbord_L20.svg
 L21	Nederlands_verkeersbord_L21.svg
+B1	Nederlands_verkeersbord_B1_2023.svg (26 dec 2026, via Wikipediapagina)
+B7	Nederlands_verkeersbord_B7.svg (26 dec 2026, via Wikipediapagina)
+G3	Nederlands_verkeersbord_G3.svg (26 dec 2026, via Wikipediapagina)
+J2	Nederlands_verkeersbord_J2_2023.svg (26 dec 2026, via Wikipediapagina)
+J3	Nederlands_verkeersbord_J3_2023.svg (26 dec 2026, via Wikipediapagina)
+L2	Nederlands_verkeersbord_L2.svg (26 dec 2026, via Wikipediapagina)
+G5	Nederlands_verkeersbord_G5.svg (26 dec 2026, via Wikipediapagina)
+G4, G6	los aangeleverd (26 dec 2026), Wikimedia Commons
+G13, J24	los aangeleverd (26 dec 2026), wordt vervangen door de Commons-versie
+
+C22a en C22c verwijderd.
