@@ -1,5 +1,5 @@
 // Straatwijs: offline werken. Verhoog VERSIE bij elke nieuwe editie van de app.
-const VERSIE = 'fw-2026-93';
+const VERSIE = 'fw-2026-94';
 const BESTANDEN = ['./', './index.html', './manifest.webmanifest', './privacy.html', './voorwaarden.html',
   './fonts/manrope-latin.woff2', './fonts/manrope-latin-ext.woff2',
   './js/drie.js', './js/voertuig.js',
