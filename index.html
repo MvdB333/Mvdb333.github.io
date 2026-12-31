@@ -4582,7 +4582,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const app=document.getElementById('app'),q=document.getElementById('q');
 document.getElementById('ed').textContent='Editie '+BRON.jaar;
 {const th=SITUATIES.filter(x=>!x.boek&&!x.hide).flatMap(x=>x.themas||[]).filter(t=>!t.go),n=new Set(SITUATIES.flatMap(x=>(x.themas||[]).flatMap(t=>t.codes.map(c=>c[0])))).size;setTimeout(()=>{const f=document.getElementById('fst');if(f)f.textContent=`${n} feitcodes · ${th.length} thema's + volledig feitenboekje`})}
-document.getElementById('foot').innerHTML=`<div class="fwarn" role="note"><div><p><b>Let op: dit is geen officiële app van de politie of het Openbaar Ministerie.</b></p><p>De inhoud kan fouten bevatten of verouderd zijn. Controleer altijd de officiële bronnen: het Feitenboekje, de wet- en regelgeving en de instructies van je werkgever. Jij beslist zelf en blijft zelf verantwoordelijk. Jenva is niet aansprakelijk voor het gebruik van deze app.</p></div></div><p class="fsrc">Bron: <a href="${BRON.url}">${esc(BRON.naam)}</a>, geldig vanaf ${esc(BRON.geldig)}. ${BRON.extra||''}De officiële tekst is leidend. Bedragen zijn exclusief administratiekosten.</p><div class="dlf"><button data-go="deel">Deel met een collega</button><button data-go="beginscherm">Zet op je beginscherm</button></div><p class="flinks"><a href="#voorwaarden">Voorwaarden en privacy</a></p><p class="fmeta"><span id="fst"></span><span>StraatWijs is van Jenva · KVK 42258674 · versie 31 dec 22:19</span></p>`;
+document.getElementById('foot').innerHTML=`<div class="fwarn" role="note"><div><p><b>Let op: dit is geen officiële app van de politie of het Openbaar Ministerie.</b></p><p>De inhoud kan fouten bevatten of verouderd zijn. Controleer altijd de officiële bronnen: het Feitenboekje, de wet- en regelgeving en de instructies van je werkgever. Jij beslist zelf en blijft zelf verantwoordelijk. Jenva is niet aansprakelijk voor het gebruik van deze app.</p></div></div><p class="fsrc">Bron: <a href="${BRON.url}">${esc(BRON.naam)}</a>, geldig vanaf ${esc(BRON.geldig)}. ${BRON.extra||''}De officiële tekst is leidend. Bedragen zijn exclusief administratiekosten.</p><div class="dlf"><button data-go="deel">Deel met een collega</button><button data-go="beginscherm">Zet op je beginscherm</button></div><p class="flinks"><a href="#voorwaarden">Voorwaarden en privacy</a></p><p class="fmeta"><span id="fst"></span><span>StraatWijs is van Jenva · KVK 42258674 · versie 31 dec 22:29</span></p>`;
 
 const WIE=[['bestuurder','Auto'],['passagier','Passagier'],['kind','Kind'],['fiets','Fietser'],['brom','Brom/snor'],['motor','Motor'],['aanhanger','Aanhanger'],['vrachtbus','Bus/vracht/taxi'],['overig','Overig'],['persoon','Persoon'],['hond','Hondenbezitter'],['voetganger','Voetganger']];
 const RULES=[['bestuurder',/bestuurder|motorvoertuig|motorrijtuig|personenauto|bedrijfsauto/],['kind',/kind|onder (3|8|12|16|18)|3 t\/m/],['passagier',/passagier|personen vervoerd/],
@@ -6564,12 +6564,20 @@ body.sub #foot .fwarn p:nth-child(2){display:none}
 q.addEventListener('input',function(){var v=q.value.trim();if(v){if(history.state&&history.state.z!=null)history.replaceState({z:v},'');else history.pushState({z:v},'')}});
 document.addEventListener('click',function(e){if(!e.target.closest('[data-terug]'))return;if(history.state&&history.state.z!=null)history.back();else{q.value='';window.SW_route()}});
 addEventListener('popstate',function(e){var z=e.state&&e.state.z;if(z){q.value=z;window.SW_wie(e.state.w||'');window.SW_route()}else if(q.value){q.value='';window.SW_route()}})})();</script>
-<style>/* Toolbox als iPhone-beginscherm (fw-2026-118) */
-body.tb{--tb-w:radial-gradient(75% 340px at 100% 330px,rgba(143,62,82,.78),transparent 72%),radial-gradient(80% 300px at 0 60px,rgba(126,163,204,.85),transparent 72%),radial-gradient(90% 380px at 12% 640px,rgba(38,86,140,.9),transparent 75%),radial-gradient(70% 260px at 88% 780px,rgba(166,113,84,.62),transparent 75%),linear-gradient(#5b7ba3,#3a567d 50%,#2c4365)}
-:root[data-theme=dark] body.tb{--tb-w:radial-gradient(75% 340px at 100% 330px,rgba(98,38,55,.7),transparent 72%),radial-gradient(80% 300px at 0 60px,rgba(54,88,129,.75),transparent 72%),radial-gradient(90% 380px at 12% 640px,rgba(21,51,88,.9),transparent 75%),radial-gradient(70% 260px at 88% 780px,rgba(97,62,45,.5),transparent 75%),linear-gradient(#27415f,#182a43 50%,#101c2e)}
+<style>/* Toolbox als iPhone-beginscherm (fw-2026-119) */
+body.tb{--tb-w:radial-gradient(75% 340px at 100% 578px,rgba(143,62,82,.78),transparent 72%),radial-gradient(80% 300px at 0 308px,rgba(126,163,204,.85),transparent 72%),radial-gradient(90% 380px at 12% 888px,rgba(38,86,140,.9),transparent 75%),radial-gradient(70% 260px at 88% 1028px,rgba(166,113,84,.62),transparent 75%),linear-gradient(#5b7ba3,#3a567d 50%,#2c4365)}
+:root[data-theme=dark] body.tb{--tb-w:radial-gradient(75% 340px at 100% 578px,rgba(98,38,55,.7),transparent 72%),radial-gradient(80% 300px at 0 308px,rgba(54,88,129,.75),transparent 72%),radial-gradient(90% 380px at 12% 888px,rgba(21,51,88,.9),transparent 75%),radial-gradient(70% 260px at 88% 1028px,rgba(97,62,45,.5),transparent 75%),linear-gradient(#27415f,#182a43 50%,#101c2e)}
 body.tb{--tb-e:#2c4365}:root[data-theme=dark] body.tb{--tb-e:#101c2e}
-/* één doorlopend behang, scrolt mee; op lange pagina's komen de gloeden terug (behalve die bovenin) */
-body.tb main{background:linear-gradient(transparent calc(100% - 180px),var(--tb-e)),var(--tb-w) var(--tb-e)!important;background-size:100% 100%,100% 1400px,100% 1400px,100% 1400px,100% 1400px,100% 100%!important;background-repeat:no-repeat,repeat-y,no-repeat,repeat-y,repeat-y,no-repeat!important;overflow:clip;min-height:calc(100vh - 100px)}
+/* het behang staat stil op het scherm, de pagina schuift eroverheen. Los vast element, want background-attachment:fixed werkt niet goed op de iPhone.
+   Het steekt 120px boven en onder uit; de gloeden staan daarom 248px (120 + kop 128) lager dan bij 118 */
+.tb-bg{display:none}
+body.tb>.tb-bg{display:block;position:fixed;z-index:-1;left:0;right:0;top:-120px;height:calc(100vh + 240px);height:calc(100lvh + 240px);background:var(--tb-w) var(--tb-e);pointer-events:none}
+body.tb{--tb-k:#13254a}:root[data-theme=dark] body.tb{--tb-k:#0a1730}
+body.tb header{background:linear-gradient(var(--tb-k),var(--tb-k)) 0 0/100% calc(100% - 23.5px) no-repeat!important}
+body.tb header::after{display:none}
+body.tb main{background:none!important;border-radius:0!important;overflow:clip;min-height:calc(100vh - 100px)}
+/* ronde hoeken onder de kop */
+body.tb main::before{content:"";position:absolute;z-index:-1;top:0;left:0;right:0;height:24px;pointer-events:none;background:radial-gradient(circle at 100% 100%,transparent 23.5px,var(--tb-k) 24px) 0 0/24px 24px no-repeat,radial-gradient(circle at 0 100%,transparent 23.5px,var(--tb-k) 24px) 100% 0/24px 24px no-repeat}
 /* kruimelpad als matglas */
 body.tb .fwcrumb .fwc-back{background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.28);color:#fff;border-radius:999px}
 body.tb .fwcrumb b,body.tb .fwcrumb i{color:#fff;opacity:1}
@@ -6619,7 +6627,7 @@ body.tb .blc b::before{content:"";position:absolute;inset:12px 5px;border:2.5px 
 body.tb-scherm footer,body.tb-scherm footer *{color:#fff!important}
 body.tb-scherm footer .warn{background:rgba(12,26,50,.28)!important;border-color:rgba(255,255,255,.2)!important}
 body.tb-scherm{background:var(--tb-e)!important}
-body.tb-scherm footer{background:var(--tb-e)!important;max-width:none!important;margin-top:0!important}
+body.tb-scherm footer{background:none!important;max-width:none!important;margin-top:0!important}
 /* menubalk als dock */
 body.tb-scherm .nav{background:#e6ecf4!important;-webkit-backdrop-filter:blur(22px) saturate(1.4);backdrop-filter:blur(22px) saturate(1.4)}
 :root[data-theme=dark] body.tb-scherm .nav{background:#162337!important}
@@ -6635,7 +6643,7 @@ body.tb #app .vuw-b>button:not([aria-pressed=true]){color:#fff!important;backgro
 body.tb #app :is(.a8-h,.vuw-h,.vuw-q,.vuw-l,.vuw-l *,.aga>a.wl,.aga>a.wl *,.empty,.dwop):not(details *,button *,.list *){color:#fff!important}
 body.tb #app .vuw-h:not(details *)>.vuw-t{color:#fff!important;text-decoration:underline}
 </style>
-<script>/* Toolbox als iPhone-beginscherm (fw-2026-118, 31 dec, ja van Mike).
+<script>/* Toolbox als iPhone-beginscherm (fw-2026-119, 31 dec, ja van Mike).
    Verandert alleen de Tools-pagina en de pagina's die je daaruit opent. */
 (function () {
   const app = document.getElementById('app'), q = document.getElementById('q'), B = document.body;
@@ -6703,6 +6711,7 @@ body.tb #app .vuw-h:not(details *)>.vuw-t{color:#fff!important;text-decoration:u
     /* ruimte tussen kop en inhoud */
     if (!app.querySelector(':scope>.tb-blad')) { const na = app.querySelector(':scope>.gtabs,:scope>.wedg') || h2 || kr; na.insertAdjacentHTML('afterend', '<div class="tb-blad" aria-hidden="true"></div>'); }
   }
+  const bg = document.createElement('div'); bg.className = 'tb-bg'; bg.setAttribute('aria-hidden', 'true'); B.prepend(bg);
   const O = new MutationObserver(() => { sync(); O.takeRecords(); });
   O.observe(app, { childList: true, subtree: true }); addEventListener('hashchange', () => setTimeout(sync)); sync();
 })();
