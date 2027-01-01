@@ -4582,7 +4582,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const app=document.getElementById('app'),q=document.getElementById('q');
 document.getElementById('ed').textContent='Editie '+BRON.jaar;
 {const th=SITUATIES.filter(x=>!x.boek&&!x.hide).flatMap(x=>x.themas||[]).filter(t=>!t.go),n=new Set(SITUATIES.flatMap(x=>(x.themas||[]).flatMap(t=>t.codes.map(c=>c[0])))).size;setTimeout(()=>{const f=document.getElementById('fst');if(f)f.textContent=`${n} feitcodes · ${th.length} thema's + volledig feitenboekje`})}
-document.getElementById('foot').innerHTML=`<div class="fwarn" role="note"><div><p><b>Let op: dit is geen officiële app van de politie of het Openbaar Ministerie.</b></p><p>De inhoud kan fouten bevatten of verouderd zijn. Controleer altijd de officiële bronnen: het Feitenboekje, de wet- en regelgeving en de instructies van je werkgever. Jij beslist zelf en blijft zelf verantwoordelijk. Jenva is niet aansprakelijk voor het gebruik van deze app.</p></div></div><p class="fsrc">Bron: <a href="${BRON.url}">${esc(BRON.naam)}</a>, geldig vanaf ${esc(BRON.geldig)}. ${BRON.extra||''}De officiële tekst is leidend. Bedragen zijn exclusief administratiekosten.</p><div class="dlf"><button data-go="deel">Deel met een collega</button><button data-go="beginscherm">Zet op je beginscherm</button></div><p class="flinks"><a href="#voorwaarden">Voorwaarden en privacy</a></p><p class="fmeta"><span id="fst"></span><span>StraatWijs is van Jenva · KVK 42258674 · versie 31 dec 22:29</span></p>`;
+document.getElementById('foot').innerHTML=`<div class="fwarn" role="note"><div><p><b>Let op: dit is geen officiële app van de politie of het Openbaar Ministerie.</b></p><p>De inhoud kan fouten bevatten of verouderd zijn. Controleer altijd de officiële bronnen: het Feitenboekje, de wet- en regelgeving en de instructies van je werkgever. Jij beslist zelf en blijft zelf verantwoordelijk. Jenva is niet aansprakelijk voor het gebruik van deze app.</p></div></div><p class="fsrc">Bron: <a href="${BRON.url}">${esc(BRON.naam)}</a>, geldig vanaf ${esc(BRON.geldig)}. ${BRON.extra||''}De officiële tekst is leidend. Bedragen zijn exclusief administratiekosten.</p><div class="dlf"><button data-go="deel">Deel met een collega</button><button data-go="beginscherm">Zet op je beginscherm</button></div><p class="flinks"><a href="#voorwaarden">Voorwaarden en privacy</a></p><p class="fmeta"><span id="fst"></span><span>StraatWijs is van Jenva · KVK 42258674 · versie 1 jan 08:32</span></p>`;
 
 const WIE=[['bestuurder','Auto'],['passagier','Passagier'],['kind','Kind'],['fiets','Fietser'],['brom','Brom/snor'],['motor','Motor'],['aanhanger','Aanhanger'],['vrachtbus','Bus/vracht/taxi'],['overig','Overig'],['persoon','Persoon'],['hond','Hondenbezitter'],['voetganger','Voetganger']];
 const RULES=[['bestuurder',/bestuurder|motorvoertuig|motorrijtuig|personenauto|bedrijfsauto/],['kind',/kind|onder (3|8|12|16|18)|3 t\/m/],['passagier',/passagier|personen vervoerd/],
@@ -6564,7 +6564,7 @@ body.sub #foot .fwarn p:nth-child(2){display:none}
 q.addEventListener('input',function(){var v=q.value.trim();if(v){if(history.state&&history.state.z!=null)history.replaceState({z:v},'');else history.pushState({z:v},'')}});
 document.addEventListener('click',function(e){if(!e.target.closest('[data-terug]'))return;if(history.state&&history.state.z!=null)history.back();else{q.value='';window.SW_route()}});
 addEventListener('popstate',function(e){var z=e.state&&e.state.z;if(z){q.value=z;window.SW_wie(e.state.w||'');window.SW_route()}else if(q.value){q.value='';window.SW_route()}})})();</script>
-<style>/* Toolbox als iPhone-beginscherm (fw-2026-119) */
+<style>/* Toolbox als iPhone-beginscherm (fw-2026-120) */
 body.tb{--tb-w:radial-gradient(75% 340px at 100% 578px,rgba(143,62,82,.78),transparent 72%),radial-gradient(80% 300px at 0 308px,rgba(126,163,204,.85),transparent 72%),radial-gradient(90% 380px at 12% 888px,rgba(38,86,140,.9),transparent 75%),radial-gradient(70% 260px at 88% 1028px,rgba(166,113,84,.62),transparent 75%),linear-gradient(#5b7ba3,#3a567d 50%,#2c4365)}
 :root[data-theme=dark] body.tb{--tb-w:radial-gradient(75% 340px at 100% 578px,rgba(98,38,55,.7),transparent 72%),radial-gradient(80% 300px at 0 308px,rgba(54,88,129,.75),transparent 72%),radial-gradient(90% 380px at 12% 888px,rgba(21,51,88,.9),transparent 75%),radial-gradient(70% 260px at 88% 1028px,rgba(97,62,45,.5),transparent 75%),linear-gradient(#27415f,#182a43 50%,#101c2e)}
 body.tb{--tb-e:#2c4365}:root[data-theme=dark] body.tb{--tb-e:#101c2e}
@@ -6642,8 +6642,34 @@ body.tb #app :is(.kc-hint,.how,.rbsrc,.pgh,.a8-x,h3.grp,.sw-bron,.dwdis,.dwbr,.d
 body.tb #app .vuw-b>button:not([aria-pressed=true]){color:#fff!important;background:rgba(255,255,255,.18)!important;border-color:rgba(255,255,255,.3)!important}
 body.tb #app :is(.a8-h,.vuw-h,.vuw-q,.vuw-l,.vuw-l *,.aga>a.wl,.aga>a.wl *,.empty,.dwop):not(details *,button *,.list *){color:#fff!important}
 body.tb #app .vuw-h:not(details *)>.vuw-t{color:#fff!important;text-decoration:underline}
+/* 120: soortkeuze bij Gebreken als één smalle balk */
+body.tb .gtabs{display:flex!important;gap:4px!important;padding:4px!important;border-radius:18px!important;background:rgba(255,255,255,.16)!important;border:1px solid rgba(255,255,255,.22)!important}
+body.tb .gtabs .tb-app{flex:1;gap:3px!important;padding:5px 2px 6px!important;border-radius:14px!important}
+body.tb .gtabs .tb-i{width:38px;height:38px;border-radius:10px;box-shadow:none}
+body.tb .gtabs .tb-app b{font-size:12px!important}
+body.tb .gtabs .tb-app[aria-pressed=true]{background:#fff!important}
+body.tb .gtabs .tb-app[aria-pressed=true] .tb-i{outline:0}
+body.tb .gtabs .tb-app[aria-pressed=true] b{color:#13264a!important;text-shadow:none}
+body.tb .gtabs+.tb-blad{height:14px;margin-top:0}
+/* 120: laptop en tablet, icoontjes in het midden */
+@media(min-width:700px){
+body.tb #app>.how:has(+.wedg){text-align:center}
+body.tb .tb-tools,body.tb .wedg{margin-left:auto!important;margin-right:auto!important}
+body.tb .a8-o:has(.tb-app),body.tb .vuw-o:has(.tb-app),body.tb .blg{display:flex!important;flex-wrap:wrap;justify-content:center;max-width:none}
+body.tb .a8-o .tb-app,body.tb .vuw-o .tb-app,body.tb .blg .blc{flex:0 0 140px;width:140px!important}
+body.tb #app :is(.a8-v,.vuw-v):has(+.a8-o .tb-app,+.vuw-o .tb-app,+.kw-h),body.tb #app .kw-h:has(+.blg){text-align:center}
+}
+/* balk naast de titel, zodat de hele auto in beeld past */
+@media(min-width:860px){
+body.tb .gtabs{position:relative;width:max-content;max-width:none;margin:-77px 0 0 auto!important}
+body.tb .gtabs .tb-app{flex:none;flex-direction:row!important;align-items:center!important;gap:9px!important;width:auto!important;padding:5px 16px 5px 6px!important}
+body.tb .gtabs .tb-app b{font-size:13.5px!important}
+body.tb .gdraw .v3d{height:clamp(280px,calc(100vh - 432px),400px)!important}
+}
+@media(min-width:700px) and (max-width:859px){body.tb .gtabs{max-width:none}}
+@media(min-width:860px){body.tb .gdraw>svg{max-height:clamp(280px,calc(100vh - 432px),400px)}}
 </style>
-<script>/* Toolbox als iPhone-beginscherm (fw-2026-119, 31 dec, ja van Mike).
+<script>/* Toolbox als iPhone-beginscherm (fw-2026-120, 31 dec, ja van Mike).
    Verandert alleen de Tools-pagina en de pagina's die je daaruit opent. */
 (function () {
   const app = document.getElementById('app'), q = document.getElementById('q'), B = document.body;
